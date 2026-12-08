@@ -24,7 +24,7 @@ export default function FloatingActions() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.6, y: 10 }}
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-caramel/30 bg-porcelain text-espresso shadow-soft transition-colors hover:bg-blush"
+            className="flex h-11 w-11 items-center justify-center rounded-none border border-caramel/30 bg-porcelain text-espresso shadow-soft transition-colors hover:bg-blush"
             aria-label="Back to top"
           >
             <ArrowUp size={17} strokeWidth={1.8} />

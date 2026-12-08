@@ -309,19 +309,20 @@ export default function HeroCake({ children }) {
   const controls = needsTap ? (
     <p className={`text-[0.7rem] uppercase tracking-[0.18em] ${isBright ? 'text-[#52331f]' : 'text-white/70'}`}>Tap the film to play</p>
   ) : (
-    <div className={`flex items-center gap-4 text-[0.7rem] uppercase tracking-[0.18em] ${isBright ? 'text-[#52331f]' : 'text-white/70'}`}>
+    <div className={`flex items-center gap-6 font-sans text-[0.66rem] font-medium uppercase tracking-[0.2em] ${isBright ? 'text-[#52331f]' : 'text-white/70'}`}>
       <button
         type="button"
         onClick={toggle}
         aria-pressed={wanted}
         aria-label={label}
-        className={`group inline-flex items-center gap-2.5 transition-colors focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 ${isBright ? 'hover:text-[#9a5e29] focus-visible:outline-[#52331f]' : 'hover:text-white focus-visible:outline-white'}`}
+        className={`group inline-flex items-center gap-2.5 transition-colors focus-visible:outline-1 focus-visible:outline-offset-4 ${isBright ? 'hover:text-[#9a5e29] focus-visible:outline-[#52331f]' : 'hover:text-white focus-visible:outline-white'}`}
       >
-        <span className={`flex h-8 w-8 items-center justify-center rounded-full border transition-colors ${isBright ? 'border-[#52331f]/40 group-hover:border-[#52331f]/80' : 'border-white/35 group-hover:border-white/70'}`}>
+        <span className={`flex h-8 w-8 items-center justify-center border transition-colors ${isBright ? 'border-[#52331f]/40 group-hover:border-[#52331f]/80' : 'border-white/35 group-hover:border-white/70'}`}>
           {icon}
         </span>
         {wanted ? 'Pause film' : 'Play film'}
       </button>
+      <span aria-hidden="true" className={`h-4 w-px ${isBright ? 'bg-[#52331f]/25' : 'bg-white/25'}`} />
       <a
         href={VIDEO_URL}
         target="_blank"
@@ -336,7 +337,7 @@ export default function HeroCake({ children }) {
 
   /* A single round button for the corner of the film on a phone. */
   const compact = needsTap ? (
-    <span className="pointer-events-none inline-flex items-center gap-2 rounded-full bg-black/40 px-3.5 py-2 text-[0.68rem] uppercase tracking-[0.16em] text-white/90 backdrop-blur-md">
+    <span className="pointer-events-none inline-flex items-center gap-2 rounded-none bg-black/40 px-3.5 py-2 text-[0.68rem] uppercase tracking-[0.16em] text-white/90 backdrop-blur-md">
       <Play size={11} strokeWidth={2.4} aria-hidden="true" />
       Tap the film to play
     </span>
@@ -346,7 +347,7 @@ export default function HeroCake({ children }) {
       onClick={toggle}
       aria-pressed={wanted}
       aria-label={label}
-      className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 bg-black/25 text-white backdrop-blur-md transition-colors active:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+      className="flex h-10 w-10 items-center justify-center rounded-none border border-white/30 bg-black/25 text-white backdrop-blur-md transition-colors active:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
     >
       {icon}
     </button>
